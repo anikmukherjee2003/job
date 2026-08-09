@@ -1,0 +1,152 @@
+[
+  {
+    "_id": "101",
+    "companyName": "HireWave Technologies",
+    "desc": "Frontend developer needed to build responsive recruitment dashboards and candidate-facing pages.",
+    "exp": 2,
+    "jobType": "Full-time",
+    "profile": "Frontend Developer",
+    "techs": [
+      "react",
+      "javascript",
+      "html",
+      "css",
+      "tailwind"
+    ]
+  },
+  {
+    "_id": "102",
+    "companyName": "TalentCore Systems",
+    "desc": "Backend developer required to create REST APIs, manage business logic, and integrate MongoDB.",
+    "exp": 3,
+    "jobType": "Full-time",
+    "profile": "Backend Developer",
+    "techs": [
+      "java",
+      "spring boot",
+      "rest api",
+      "mongodb",
+      "maven"
+    ]
+  },
+  {
+    "_id": "103",
+    "companyName": "RecruitNext Labs",
+    "desc": "Full stack developer wanted for end-to-end development of recruitment workflows and admin tools.",
+    "exp": 4,
+    "jobType": "Remote",
+    "profile": "Full Stack Developer",
+    "techs": [
+      "react",
+      "java",
+      "spring boot",
+      "mongodb",
+      "axios"
+    ]
+  },
+  {
+    "_id": "104",
+    "companyName": "QualityWorks Digital",
+    "desc": "QA automation engineer required to design test cases and automate regression testing for web features.",
+    "exp": 2,
+    "jobType": "Contract",
+    "profile": "QA Automation Engineer",
+    "techs": [
+      "selenium",
+      "java",
+      "testing",
+      "postman",
+      "jira"
+    ]
+  },
+  {
+    "_id": "105",
+    "companyName": "PeopleFlow Studio",
+    "desc": "UI UX designer needed to improve candidate journeys, employer dashboards, and application forms.",
+    "exp": 3,
+    "jobType": "Part-time",
+    "profile": "UI UX Designer",
+    "techs": [
+      "figma",
+      "wireframes",
+      "prototyping",
+      "user research",
+      "design systems"
+    ]
+  },
+  {
+    "_id": "106",
+    "companyName": "CloudBridge Careers",
+    "desc": "DevOps engineer required to manage deployments, CI/CD pipelines, monitoring, and cloud infrastructure.",
+    "exp": 5,
+    "jobType": "Full-time",
+    "profile": "DevOps Engineer",
+    "techs": [
+      "docker",
+      "kubernetes",
+      "jenkins",
+      "aws",
+      "linux"
+    ]
+  },
+  {
+    "_id": "107",
+    "companyName": "InsightHire Analytics",
+    "desc": "Data analyst needed to analyze hiring trends, generate recruitment reports, and build dashboards.",
+    "exp": 2,
+    "jobType": "Remote",
+    "profile": "Data Analyst",
+    "techs": [
+      "sql",
+      "excel",
+      "power bi",
+      "python",
+      "data visualization"
+    ]
+  },
+  {
+    "_id": "108",
+    "companyName": "HumanFirst Recruitment",
+    "desc": "HR recruiter required to screen candidates, coordinate interviews, and manage hiring pipelines.",
+    "exp": 1,
+    "jobType": "Internship",
+    "profile": "HR Recruiter",
+    "techs": [
+      "recruitment",
+      "screening",
+      "communication",
+      "interviewing",
+      "ats"
+    ]
+  },
+  {
+    "_id": "109",
+    "companyName": "Milestone Talent Group",
+    "desc": "Project manager needed to coordinate product releases, track milestones, and manage technical teams.",
+    "exp": 6,
+    "jobType": "Full-time",
+    "profile": "Project Manager",
+    "techs": [
+      "agile",
+      "scrum",
+      "planning",
+      "risk management",
+      "stakeholder management"
+    ]
+  },
+  {
+    "_id": "110",
+    "companyName": "ScaleOps Cloud",
+    "desc": "Cloud engineer required to maintain scalable cloud services and improve application reliability.",
+    "exp": 4,
+    "jobType": "Contract",
+    "profile": "Cloud Engineer",
+    "techs": [
+      "aws",
+      "azure",
+      "cloud",
+      "networking",
+      "security"
+    ]
+  }
+]
